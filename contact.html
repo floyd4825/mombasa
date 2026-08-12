@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Mombasa Cement</title>
+    <style>
+         :root {
+            --primary: #0d3b66;
+            --primary-dark: #072b49;
+            --accent: #f59e0b;
+            --light: #f5f7fb;
+            --white: #ffffff;
+            --muted: #6b7280;
+            --border: #e5e7eb;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        
+        body {
+            background: var(--light);
+            color: #1f2937;
+            line-height: 1.7;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .topbar {
+            background: var(--primary-dark);
+            color: white;
+            padding: 12px 0;
+        }
+        
+        .topbar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        
+        nav {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 20px;
+            flex-wrap: wrap;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+        
+        .nav-links a {
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .page {
+            padding: 56px 0 80px;
+        }
+        
+        .hero-box {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border-radius: 20px;
+            padding: 36px 28px;
+            margin-bottom: 32px;
+            box-shadow: 0 12px 28px rgba(13, 59, 102, 0.14);
+        }
+        
+        .hero-box h1 {
+            font-size: clamp(2rem, 3vw, 3rem);
+            margin-bottom: 10px;
+        }
+        
+        .hero-box p {
+            color: rgba(255, 255, 255, 0.85);
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+        
+        .card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+        }
+        
+        .card h2 {
+            color: var(--primary);
+            margin-bottom: 18px;
+        }
+        
+        .list {
+            list-style: none;
+            display: grid;
+            gap: 12px;
+            color: var(--muted);
+        }
+        
+        .list strong {
+            color: #1f2937;
+        }
+        
+        .cta {
+            display: inline-block;
+            background: var(--accent);
+            color: #1d1d1d;
+            font-weight: 700;
+            border-radius: 999px;
+            padding: 12px 20px;
+            margin-top: 18px;
+        }
+        
+        .note {
+            background: #fff3d6;
+            border: 1px solid #f4d998;
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-top: 20px;
+            color: #1f2937;
+            font-weight: 600;
+        }
+        
+        .inquiry-form {
+            margin-top: 24px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+        }
+        
+        .inquiry-form h2 {
+            color: var(--primary);
+            margin-bottom: 18px;
+        }
+        
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+        
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 12px;
+            border: 1px solid #d1d5db;
+            font: inherit;
+            background: #f9fafb;
+            color: #111827;
+        }
+        
+        .field textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #1d1d1d;
+            border: none;
+            border-radius: 999px;
+            padding: 12px 22px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 18px;
+        }
+        
+        .footer-contact {
+            background: #0d1824;
+            color: rgba(255, 255, 255, 0.9);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 16px 20px;
+        }
+        
+        .footer-contact-inner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 26px;
+            flex-wrap: wrap;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        footer {
+            background: #0d1824;
+            color: rgba(255, 255, 255, 0.8);
+            padding: 28px 20px;
+        }
+        
+        @media (max-width:800px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span>Trusted cement and construction supplies in Mombasa, Kenya</span>
+            <a href="tel:0788028456">Call: 0788 028 456</a>
+        </div>
+    </div>
+
+    <nav>
+        <div class="container nav-inner">
+            <a href="index.html" style="font-weight:800;color:var(--primary);font-size:1.2rem;">Mombasa Cement</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page">
+        <div class="container">
+            <div class="hero-box">
+                <h1>Contact Mombasa Cement</h1>
+                <p>We are ready to help you with product availability, pricing, and order arrangements for your construction project.</p>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h2>Get in touch</h2>
+                    <ul class="list">
+                        <li><strong>Email:</strong> Cementmombasa4@gmail.com</li>
+                        <li><strong>Phone:</strong> 0788 028 456</li>
+                        <li><strong>Location:</strong> Mombasa, Kenya</li>
+                        <li><strong>Business Type:</strong> Cement, Roofing, Steel, Tanks and Construction Supplies</li>
+                    </ul>
+                    <a class="cta" href="tel:0788028456">Call to Order</a>
+                </div>
+
+                <div class="card">
+                    <h2>How we help</h2>
+                    <ul class="list">
+                        <li>Quick response on prices and stock</li>
+                        <li>Support for homeowners and contractors</li>
+                        <li>Material guidance for project requirements</li>
+                        <li>Delivery and order support for needed supplies</li>
+                    </ul>
+                    <div class="note">We are ready to assist with your next cement, roofing, tank, or steel order.</div>
+                </div>
+            </div>
+
+            <form class="inquiry-form" action="mailto:Cementmombasa4@gmail.com" method="post" enctype="text/plain">
+                <h2>Send an inquiry</h2>
+                <div class="form-grid">
+                    <label class="field">
+                        Full name
+                        <input type="text" name="Full Name" placeholder="Your name" required>
+                    </label>
+                    <label class="field">
+                        Phone number
+                        <input type="tel" name="Phone Number" placeholder="0712 345 678" required>
+                    </label>
+                    <label class="field">
+                        Email address
+                        <input type="email" name="Email Address" placeholder="you@example.com" required>
+                    </label>
+                    <label class="field">
+                        Product needed
+                        <select name="Product Needed">
+                            <option value="Cement">Cement</option>
+                            <option value="Roofing Sheets">Roofing Sheets</option>
+                            <option value="Water Tank">Water Tank</option>
+                            <option value="Steel">Steel</option>
+                            <option value="Chain Link">Chain Link</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </label>
+                    <div class="field" style="grid-column: 1 / -1;">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="Message" placeholder="Tell us the quantity, product type, and delivery location you need."></textarea>
+                    </div>
+                </div>
+                <button class="submit-btn" type="submit">Send Inquiry</button>
+            </form>
+        </div>
+    </main>
+
+    <div class="footer-contact">
+        <div class="container footer-contact-inner">
+            <div><strong>Email:</strong> Cementmombasa4@gmail.com</div>
+            <div><strong>Phone:</strong> 0788 028 456</div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+            <span>© 2026 Mombasa Cement</span>
+            <span>Quality building materials in Mombasa, Kenya</span>
+        </div>
+    </footer>
+</body>
+
+</html>

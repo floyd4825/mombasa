@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mombasa Cement supplies quality cement, roofing materials, steel, tanks, and construction essentials for homes, builders, and contractors in Kenya.">
+    <title>Mombasa Cement | Trusted Building Materials in Kenya</title>
+    <style>
+         :root {
+            --primary: #1d6f36;
+            --primary-dark: #144d25;
+            --accent: #79b84c;
+            --accent-soft: #e8f7e8;
+            --text: #163f23;
+            --muted: #5b764f;
+            --light: #f8fcf7;
+            --white: #ffffff;
+            --border: #d7e8db;
+            --success: #1f9d68;
+            --shadow: 0 14px 35px rgba(15, 23, 42, 0.09);
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .site-logo {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .topbar {
+            background: var(--primary-dark);
+            color: var(--white);
+            font-size: 0.92rem;
+            padding: 12px 0;
+        }
+        
+        .topbar-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .topbar span {
+            opacity: 0.9;
+        }
+        
+        .topbar a {
+            color: var(--white);
+            font-weight: 600;
+        }
+        
+        .hero {
+            position: relative;
+            color: var(--white);
+            padding: 62px 0 70px;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(29, 111, 54, 0.95), rgba(20, 77, 37, 0.92));
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url("simba cement.jpg"), url("rhino cement.jpeg");
+            background-size: 35%, 35%;
+            background-repeat: repeat, repeat;
+            background-position: top left, center right;
+            filter: brightness(0.55);
+            opacity: 0.85;
+            z-index: 0;
+        }
+
+        .hero-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1.3fr 0.9fr;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .hero-card {
+            max-width: 100%;
+        }
+
+            font-size: 1.08rem;
+            color: rgba(255, 255, 255, 0.87);
+            max-width: 650px;
+        }
+        
+        .cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 20px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 999px;
+            padding: 14px 24px;
+            font-weight: 700;
+            transition: 0.2s ease;
+        }
+        
+        .btn-primary {
+            background: var(--accent);
+            color: #1d1d1d;
+            box-shadow: 0 10px 24px rgba(245, 158, 11, 0.2);
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.12);
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .hero-card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: var(--shadow);
+        }
+        
+        .hero-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 18px;
+            color: #fff;
+        }
+        
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+        
+        .stat {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            padding: 18px 14px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        
+        .stat strong {
+            display: block;
+            font-size: 1.5rem;
+            color: var(--accent);
+        }
+        
+        .section {
+            padding: 72px 0;
+        }
+        
+        .section-header {
+            margin-bottom: 28px;
+        }
+        
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.85rem;
+            letter-spacing: 0.08em;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+            background: #def6df;
+            padding: 8px 12px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+        
+        h2 {
+            font-size: clamp(1.8rem, 2vw, 2.6rem);
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+        
+        .lead {
+            max-width: 760px;
+            color: var(--muted);
+            font-size: 1.04rem;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 26px;
+            align-items: center;
+        }
+        
+        .about-box,
+        .feature-box,
+        .card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+        }
+        
+        .about-box {
+            padding: 28px;
+        }
+        
+        .about-box p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+        
+        .check-list {
+            list-style: none;
+            display: grid;
+            gap: 12px;
+            margin-top: 18px;
+        }
+        
+        .check-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--text);
+            font-weight: 600;
+        }
+        
+        .check-list li::before {
+            content: '✓';
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #e4f8e4;
+            color: var(--success);
+            font-weight: 800;
+        }
+        
+        .highlight-box {
+            padding: 26px;
+            background: linear-gradient(135deg, #dff4dc, #f8fbf3);
+            border-radius: 18px;
+            border: 1px solid #d7eed8;
+        }
+        
+        .highlight-box h3 {
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+        
+        .highlight-box ul {
+            list-style: none;
+            display: grid;
+            gap: 8px;
+            color: var(--text);
+            font-weight: 600;
+        }
+        
+        .feature-grid,
+        .product-grid,
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+        
+        .feature-box {
+            padding: 24px 22px;
+        }
+        
+        .icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--accent-soft);
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+        }
+        
+        .feature-box h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+        
+        .feature-box p {
+            color: var(--muted);
+        }
+        
+        .products {
+            background: #f0faf0;
+        }
+        
+        .product-grid {
+            margin-top: 10px;
+        }
+        
+        .catalog-section {
+            margin-top: 32px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 24px 20px 10px;
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+        }
+        
+        .catalog-header {
+            margin-bottom: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        
+        .catalog-header h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+        
+        .catalog-header .tag {
+            background: var(--accent-soft);
+            color: var(--primary-dark);
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 8px 12px;
+            border-radius: 999px;
+        }
+        
+        .catalog-card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+            display: flex;
+            flex-direction: column;
+            min-height: 100%;
+        }
+        
+        .catalog-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            background: #dfe7ef;
+        }
+        
+        .catalog-card-body {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            flex: 1;
+        }
+        
+        .catalog-card h4 {
+            font-size: 1.08rem;
+            color: var(--primary);
+        }
+        
+        .catalog-card .price {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-top: 0;
+        }
+        
+        .order-btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--accent);
+            color: #1d1d1d;
+            font-weight: 700;
+            border-radius: 999px;
+            padding: 10px 14px;
+            margin-top: auto;
+            text-align: center;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .order-btn:hover {
+            transform: translateY(-1px);
+            background: #f7b63d;
+        }
+
+        .card {
+            overflow: hidden;
+        }
+        
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            background: #dfe7ef;
+        }
+        
+        .card-body {
+            padding: 18px 16px 20px;
+        }
+        
+        .card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+        
+        .card p {
+            color: var(--muted);
+            font-size: 0.96rem;
+        }
+        
+        .price {
+            font-size: 1.18rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-top: 12px;
+            display: inline-block;
+        }
+        
+        .cta-banner {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--white);
+            border-radius: 22px;
+            padding: 36px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            box-shadow: var(--shadow);
+        }
+        
+        .cta-banner h3 {
+            font-size: clamp(1.5rem, 2vw, 2.2rem);
+            margin-bottom: 6px;
+        }
+        
+        .cta-banner p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 26px;
+        }
+        
+        .contact-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+        }
+        
+        .contact-list {
+            list-style: none;
+            display: grid;
+            gap: 14px;
+            margin-top: 18px;
+            color: var(--muted);
+        }
+        
+        .contact-list strong {
+            color: var(--text);
+        }
+        
+        .mini-cta {
+            background: var(--accent-soft);
+            border: 1px solid #f4d998;
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-top: 18px;
+            color: var(--text);
+            font-weight: 600;
+        }
+        
+        .footer-contact {
+            background: #0d1824;
+            color: rgba(255, 255, 255, 0.9);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 16px 20px;
+        }
+        
+        .footer-contact-inner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 26px;
+            flex-wrap: wrap;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            font-weight: 600;
+        }
+        
+        footer {
+            background: #0d1824;
+            color: rgba(255, 255, 255, 0.8);
+            padding: 30px 20px 40px;
+        }
+        
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            align-items: center;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-panel {
+            position: fixed;
+            bottom: 24px;
+            left: 24px;
+            width: min(340px, calc(100% - 48px));
+            background: rgba(13, 59, 102, 0.92);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 20px;
+            padding: 18px 20px;
+            color: #ffffff;
+            z-index: 30;
+            box-shadow: 0 24px 40px rgba(10, 22, 47, 0.25);
+            backdrop-filter: blur(12px);
+        }
+
+        .testimonial-panel h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        .testimonial-list {
+            position: relative;
+            height: 5.2rem;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .testimonial-list li {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            display: flex;
+            align-items: center;
+            padding-right: 8px;
+            line-height: 1.5;
+            font-size: 0.95rem;
+            animation: testimonialLoop 25s ease-in-out infinite;
+        }
+
+        .testimonial-list li:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .testimonial-list li:nth-child(2) {
+            animation-delay: 5s;
+        }
+
+        .testimonial-list li:nth-child(3) {
+            animation-delay: 10s;
+        }
+
+        .testimonial-list li:nth-child(4) {
+            animation-delay: 15s;
+        }
+
+        .testimonial-list li:nth-child(5) {
+            animation-delay: 20s;
+        }
+
+        @keyframes testimonialLoop {
+            0%, 16%, 20% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            5%, 21%, 100% {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .hero-grid,
+            .about-grid,
+            .contact-grid,
+            .catalog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 50px 0 60px;
+            }
+
+            .hero-card {
+                margin-top: 24px;
+            }
+
+            .hero h1 {
+                font-size: clamp(2rem, 4vw, 3rem);
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .section {
+                padding: 58px 0;
+            }
+            .hero {
+                padding-top: 32px;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+            .hero-card {
+                padding: 20px;
+            }
+            .cta-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .btn,
+            .order-btn {
+                width: 100%;
+            }
+            .catalog-card img {
+                min-height: 200px;
+            }
+            .catalog-card .price {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span>Trusted cement and construction supplies in Mombasa, Kenya</span>
+            <a href="tel:0788028456">Call: 0788 028 456</a>
+        </div>
+    </div>
+
+    <nav style="background:#ffffff;border-bottom:1px solid #e5e7eb;position:sticky;top:0;z-index:10;">
+        <div class="container" style="display:flex;justify-content:space-between;align-items:center;padding:16px 20px;flex-wrap:wrap;gap:12px;">
+            <a href="index.html" style="display:flex;align-items:center;gap:10px;font-weight:800;color:var(--primary);font-size:1.2rem;">
+                <img src="logoo.jpeg" alt="Mombasa Cement logo" class="site-logo">
+                <span>Mombasa Cement</span>
+            </a>
+            <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center;">
+                <a href="index.html" style="font-weight:600;color:var(--text);">Home</a>
+                <a href="about.html" style="font-weight:600;color:var(--text);">About Us</a>
+                <a href="contact.html" style="font-weight:600;color:var(--text);">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-grid">
+            <div>
+                <div class="eyebrow">Mombasa Cement</div>
+                <h1>Strong foundations start with reliable materials.</h1>
+                <p>
+                    We supply quality cement, roofing sheets, water tanks, steel bars, binding wire, and a range of building essentials for homeowners, developers, and contractors across Kenya.
+                </p>
+                <div class="cta-row">
+                    <a href="tel:0788028456" class="btn btn-primary">Order by Phone</a>
+                    <a href="mailto:Cementmombasa4@gmail.com" class="btn btn-secondary">Email Us</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <h3>Why customers choose us</h3>
+                <div class="stat-grid">
+                    <div class="stat">
+                        <strong>Fast</strong> Supply and quick order response
+                    </div>
+                    <div class="stat">
+                        <strong>Trusted</strong> Construction materials for homes and projects
+                    </div>
+                    <div class="stat">
+                        <strong>Wide</strong> Range of cement and hardware products
+                    </div>
+                    <div class="stat">
+                        <strong>Value</strong> Competitive prices for builders and families
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">Why choose us</div>
+                    <h2>Built for strong projects, reliable supply, and fair pricing</h2>
+                </div>
+
+                <div class="feature-grid">
+                    <div class="feature-box">
+                        <div class="icon">🏗️</div>
+                        <h3>Construction focus</h3>
+                        <p>We specialize in materials that support concrete work, roofing, structural builds, and general site requirements.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="icon">📦</div>
+                        <h3>Wide product range</h3>
+                        <p>From cement sacks to water tanks and reinforcement steel, we keep essential materials available for many project needs.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="icon">💬</div>
+                        <h3>Customer support</h3>
+                        <p>We work with clients who need clear product guidance and practical recommendations for their build.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="icon">💰</div>
+                        <h3>Competitive pricing</h3>
+                        <p>Our pricing model is designed to give value to both individual buyers and larger project requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section products">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">Our product list</div>
+                    <h2>All building materials in one reliable stock list</h2>
+                </div>
+
+                <div class="catalog-section">
+                    <div class="catalog-header">
+                        <h3>Cement Factory Prices</h3>
+                        <span class="tag">Best value stock</span>
+                    </div>
+                    <div class="catalog-grid">
+                        <article class="catalog-card">
+                            <img src="simba cement.jpg" alt="Simba Cement 32.5R">
+                            <div class="catalog-card-body">
+                                <h4>Simba Cement 32.5R</h4>
+                                <span class="price">Ksh. 600</span>
+<a class="order-btn" href="https://wa.me/254788028456?text=Hello%2C%20I%20would%20like%20to%20order%20Simba%20Cement%2032.5R.%20Please%20send%20me%20details.">Order Now</a>
+                    </div>
+                </article>
+
+                        <article class="catalog-card">
+                            <img src="cement4.jpg" alt="Simba Cement 42.5N">
+                            <div class="catalog-card-body">
+                                <h4>Simba Cement 42.5N</h4>
+                                <span class="price">Ksh. 700</span>
+                                <a class="order-btn" href="https://wa.me/254788028456?text=Hello%2C%20I%20would%20like%20to%20order%20Simba%20Cement%2042.5N.%20Please%20send%20me%20details.">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="cement3.jpg" alt="Blue Triangle Cement">
+                            <div class="catalog-card-body">
+                                <h4>Blue Triangle</h4>
+                                <span class="price">Ksh. 630</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="bamburi%20cement.jpeg" alt="Bamburi Cement">
+                            <div class="catalog-card-body">
+                                <h4>Bamburi Cement</h4>
+                                <span class="price">Ksh. 600</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="rhino cement.jpeg" alt="Rhino Cement">
+                            <div class="catalog-card-body">
+                                <h4>Rhino Cement</h4>
+                                <span class="price">Ksh. 650</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="savannah cement.jpeg" alt="Savannah Cement">
+                            <div class="catalog-card-body">
+                                <h4>Savannah Cement</h4>
+                                <span class="price">Ksh. 650</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="rai cement.jpeg" alt="Rai Cement">
+                            <div class="catalog-card-body">
+                                <h4>Rai Cement</h4>
+                                <span class="price">Ksh. 600</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="catalog-section">
+                    <div class="catalog-header">
+                        <h3>Water Tanks (Kentank) Available On Offer</h3>
+                        <span class="tag">Storage solutions</span>
+                    </div>
+                    <div class="catalog-grid">
+                        <article class="catalog-card">
+                            <img src="tank%20(1).jpeg" alt="1000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>1000 Litres</h4>
+                                <span class="price">Ksh. 4,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="tank%20(2).jpeg" alt="2000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>2000 Litres</h4>
+                                <span class="price">Ksh. 10,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="tank%20(3).jpeg" alt="3000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>3000 Litres</h4>
+                                <span class="price">Ksh. 14,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="tank%20(5).jpeg" alt="4000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>4000 Litres</h4>
+                                <span class="price">Ksh. 18,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="tank%20(6).jpeg" alt="5000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>5000 Litres</h4>
+                                <span class="price">Ksh. 24,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="tank%20(7).jpeg" alt="6000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>6000 Litres</h4>
+                                <span class="price">Ksh. 27,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="tank%20(8).jpeg" alt="8000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>8000 Litres</h4>
+                                <span class="price">Ksh. 32,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="tank%20(10).jpeg" alt="10000 Litre Water Tank">
+                            <div class="catalog-card-body">
+                                <h4>10000 Litres</h4>
+                                <span class="price">Ksh. 45,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="catalog-section">
+                    <div class="catalog-header">
+                        <h3>Iron Sheets</h3>
+                        <span class="tag">Per Metre</span>
+                    </div>
+                    <div class="catalog-grid">
+                        <article class="catalog-card">
+                            <img src="box%20profile%20iron%20sheet.jpeg" alt="Box Profile Iron Sheet">
+                            <div class="catalog-card-body">
+                                <h4>Box Profile Iron Sheet</h4>
+                                <span class="price">Ksh. 400</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="ordinary mabati.jpeg" alt="Ordinary Iron Sheet">
+                            <div class="catalog-card-body">
+                                <h4>Ordinary Iron Sheet</h4>
+                                <span class="price">Ksh. 300</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="corrugated%20iron%20sheet.jpeg" alt="Corrugated Iron Sheet">
+                            <div class="catalog-card-body">
+                                <h4>Corrugated Iron Sheet</h4>
+                                <span class="price">Ksh. 350</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="versatile%20iron%20sheet.jpeg" alt="Versatile Iron Sheet">
+                            <div class="catalog-card-body">
+                                <h4>Versatile Iron Sheet</h4>
+                                <span class="price">Ksh. 600</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="roman%20tile%20iron%20sheet.jpeg" alt="Roman Tile Iron Sheet">
+                            <div class="catalog-card-body">
+                                <h4>Roman Tile Iron Sheet</h4>
+                                <span class="price">Ksh. 500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="ordinary%20rejected%20iron%20sheet.jpeg" alt="Ordinary Reject Iron Sheet">
+                            <div class="catalog-card-body">
+                                <h4>Ordinary Reject Iron Sheet</h4>
+                                <span class="price">Ksh. 150</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="box%20profile%20reject%20iron%20sheet%20.jpeg" alt="Box Profile Reject Iron Sheet">
+                            <div class="catalog-card-body">
+                                <h4>Box Profile Reject Iron Sheet</h4>
+                                <span class="price">Ksh. 200</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="catalog-section">
+                    <div class="catalog-header">
+                        <h3>Selling Building Steel</h3>
+                        <span class="tag">Reinforcement &amp; wire</span>
+                    </div>
+                    <div class="catalog-grid">
+                        <article class="catalog-card">
+                            <img src="D%208%20(1).jpeg" alt="D-8 Steel">
+                            <div class="catalog-card-body">
+                                <h4>D-8</h4>
+                                <span class="price">Ksh. 450</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="D%208%20(2).jpeg" alt="D10 Steel">
+                            <div class="catalog-card-body">
+                                <h4>D10</h4>
+                                <span class="price">Ksh. 750</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="D12.jpeg" alt="D12 Steel">
+                            <div class="catalog-card-body">
+                                <h4>D12</h4>
+                                <span class="price">Ksh. 1,020</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="D%2016.jpeg" alt="D16 Steel">
+                            <div class="catalog-card-body">
+                                <h4>D16</h4>
+                                <span class="price">Ksh. 2,050</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="D%2025.jpeg" alt="D25 Steel">
+                            <div class="catalog-card-body">
+                                <h4>D25</h4>
+                                <span class="price">Ksh. 5,750</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="R%206.jpeg" alt="R6 Steel">
+                            <div class="catalog-card-body">
+                                <h4>R6</h4>
+                                <span class="price">Ksh. 210</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="R%208.jpeg" alt="R8 Steel">
+                            <div class="catalog-card-body">
+                                <h4>R8</h4>
+                                <span class="price">Ksh. 450</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="R10.jpeg" alt="R10 Steel">
+                            <div class="catalog-card-body">
+                                <h4>R10</h4>
+                                <span class="price">Ksh. 850</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="R%2012.jpeg" alt="R12 Steel">
+                            <div class="catalog-card-body">
+                                <h4>R12</h4>
+                                <span class="price">Ksh. 1,350</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="R16.jpeg" alt="R16 Steel">
+                            <div class="catalog-card-body">
+                                <h4>R16</h4>
+                                <span class="price">Ksh. 2,300</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="binding%20wire.jpeg" alt="Binding Wire">
+                            <div class="catalog-card-body">
+                                <h4>Binding Wire</h4>
+                                <span class="price">Ksh. 2,780</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="HOOP%20IRON.jpeg" alt="Hoop Iron">
+                            <div class="catalog-card-body">
+                                <h4>Hoop Iron</h4>
+                                <span class="price">Ksh. 3,000</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="catalog-section">
+                    <div class="catalog-header">
+                        <h3>Chain Link (18 Metres, 14 Gauge)</h3>
+                        <span class="tag">Security fencing</span>
+                    </div>
+                    <div class="catalog-grid">
+                        <article class="catalog-card">
+                            <img src="chain%20link.jpeg" alt="4 feet chain link">
+                            <div class="catalog-card-body">
+                                <h4>4 Feet</h4>
+                                <span class="price">Ksh. 1,800</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="5%20FEET.jpeg" alt="5 feet chain link">
+                            <div class="catalog-card-body">
+                                <h4>5 Feet</h4>
+                                <span class="price">Ksh. 2,300</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="6%20FEET.jpeg" alt="6 feet chain link">
+                            <div class="catalog-card-body">
+                                <h4>6 Feet</h4>
+                                <span class="price">Ksh. 2,800</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="image%2033.jpeg" alt="7 feet chain link">
+                            <div class="catalog-card-body">
+                                <h4>7 Feet</h4>
+                                <span class="price">Ksh. 3,100</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+
+                        <article class="catalog-card">
+                            <img src="8%20FEET.jpeg" alt="8 feet chain link">
+                            <div class="catalog-card-body">
+                                <h4>8 Feet</h4>
+                                <span class="price">Ksh. 3,500</span>
+                                <a class="order-btn" href="tel:0788028456">Order Now</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="cta-banner">
+                    <div>
+                        <h3>Need reliable supplies for your next project?</h3>
+                        <p>Speak with Mombasa Cement for cement, roofing, tanks, and hardware stock.</p>
+                    </div>
+                    <a href="tel:0788028456" class="btn btn-primary">Call 0788 028 456</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="footer-contact">
+        <div class="container footer-contact-inner">
+            <div><strong>Email:</strong> Cementmombasa4@gmail.com</div>
+            <div><strong>Phone:</strong> 0788 028 456</div>
+        </div>
+    </div>
+
+    <div class="testimonial-panel">
+        <ul class="testimonial-list">
+            <li>“Fast delivery and strong cement — perfect for our house foundation.” – Aisha, Kwale</li>
+            <li>“Great quality cement and excellent customer care.” – James, Malindi</li>
+            <li>“Affordable prices and reliable supply from Mombasa Cement.” – Mercy, Kilifi</li>
+            <li>“The materials arrived on time and the team was very helpful.” – Peter, Ukunda</li>
+            <li>“Trusted supplier for our building projects in Mombasa and beyond.” – Caroline, Voi</li>
+        </ul>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div>© 2026 Mombasa Cement. All rights reserved.</div>
+            <div>Quality cement and building materials in Mombasa, Kenya</div>
+        </div>
+    </footer>
+</body>
+
+</html>

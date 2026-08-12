@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Mombasa Cement</title>
+    <style>
+         :root {
+            --primary: #0d3b66;
+            --primary-dark: #072b49;
+            --accent: #f59e0b;
+            --light: #f5f7fb;
+            --white: #ffffff;
+            --muted: #6b7280;
+            --border: #e5e7eb;
+            --success: #1f9d68;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        
+        body {
+            background: var(--light);
+            color: #1f2937;
+            line-height: 1.7;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .topbar {
+            background: var(--primary-dark);
+            color: white;
+            padding: 12px 0;
+        }
+        
+        .topbar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        
+        nav {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 20px;
+            flex-wrap: wrap;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+        
+        .nav-links a {
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .page {
+            padding: 56px 0 80px;
+        }
+        
+        .hero-box {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border-radius: 20px;
+            padding: 36px 28px;
+            margin-bottom: 32px;
+            box-shadow: 0 12px 28px rgba(13, 59, 102, 0.14);
+        }
+        
+        .hero-box h1 {
+            font-size: clamp(2rem, 3vw, 3rem);
+            margin-bottom: 10px;
+        }
+        
+        .hero-box p {
+            color: rgba(255, 255, 255, 0.85);
+            max-width: 750px;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 24px;
+        }
+        
+        .card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+        }
+        
+        .card h2 {
+            margin-bottom: 16px;
+            color: var(--primary);
+        }
+        
+        .card p {
+            color: var(--muted);
+            margin-bottom: 14px;
+        }
+        
+        .check-list {
+            list-style: none;
+            display: grid;
+            gap: 10px;
+        }
+        
+        .check-list li::before {
+            content: '✓';
+            display: inline-block;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #eafaf3;
+            color: var(--success);
+            text-align: center;
+            font-weight: 800;
+            margin-right: 10px;
+        }
+        
+        .info-box {
+            background: linear-gradient(135deg, #eaf2ff, #fff9ef);
+            border: 1px solid #d7e7ff;
+            border-radius: 18px;
+            padding: 24px;
+        }
+        
+        .info-box h3 {
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        
+        .info-box ul {
+            list-style: none;
+            display: grid;
+            gap: 8px;
+            color: #1f2937;
+            font-weight: 600;
+        }
+        
+        .cta {
+            display: inline-block;
+            background: var(--accent);
+            color: #1d1d1d;
+            font-weight: 700;
+            border-radius: 999px;
+            padding: 12px 20px;
+            margin-top: 18px;
+        }
+        
+        .footer-contact {
+            background: #0d1824;
+            color: rgba(255, 255, 255, 0.9);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 16px 20px;
+        }
+        
+        .footer-contact-inner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 26px;
+            flex-wrap: wrap;
+            text-align: center;
+            font-weight: 600;
+        }
+        
+        footer {
+            background: #0d1824;
+            color: rgba(255, 255, 255, 0.8);
+            padding: 28px 20px;
+        }
+        
+        @media (max-width: 800px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <span>Trusted cement and construction supplies in Mombasa, Kenya</span>
+            <a href="tel:0788028456">Call: 0788 028 456</a>
+        </div>
+    </div>
+
+    <nav>
+        <div class="container nav-inner">
+            <a href="index.html" style="font-weight:800;color:var(--primary);font-size:1.2rem;">Mombasa Cement</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page">
+        <div class="container">
+            <div class="hero-box">
+                <h1>About Mombasa Cement</h1>
+                <p>Mombasa Cement is committed to supplying dependable building materials that support homes, contractors, and major construction projects across Kenya.</p>
+            </div>
+
+            <div class="content-grid">
+                <div class="card">
+                    <h2>Our mission</h2>
+                    <p>We provide trusted construction materials, practical advice, and fair pricing to help customers complete projects with confidence and efficiency.</p>
+                    <p>From cement to roofing materials and reinforcement steel, we focus on quality products that meet the needs of residential and commercial construction.</p>
+                    <ul class="check-list">
+                        <li>Reliable products for homes and projects</li>
+                        <li>Support for builders, contractors, and homeowners</li>
+                        <li>Fair pricing and practical material guidance</li>
+                    </ul>
+                    <a class="cta" href="tel:0788028456">Order Now</a>
+                </div>
+
+                <div class="info-box">
+                    <h3>What we supply</h3>
+                    <ul>
+                        <li>• Cement and masonry products</li>
+                        <li>• Water tanks and storage systems</li>
+                        <li>• Roofing sheets and iron sheets</li>
+                        <li>• Steel bars, wire, and chain link</li>
+                        <li>• Construction essentials for projects and repairs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div class="footer-contact">
+        <div class="container footer-contact-inner">
+            <div><strong>Email:</strong> Cementmombasa4@gmail.com</div>
+            <div><strong>Phone:</strong> 0788 028 456</div>
+        </div>
+    </div>
+    <footer>
+        <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+            <span>© 2026 Mombasa Cement</span>
+            <span>Quality building materials in Mombasa, Kenya</span>
+        </div>
+    </footer>
+</body>
+
+</html>
